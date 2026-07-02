@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sportive Revenue Growth Meeting Brief</title>
+<style>
+  :root{--green:#24841f;--deep:#0e3b18;--orange:#e65a12;--cream:#f8f4ea;--sand:#efe3ce;--ink:#142015;--muted:#596656;--line:#e0d2bb;--white:#fffdf8}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--white);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.55}
+  a{color:var(--deep);font-weight:800;text-decoration:none;border-bottom:1px solid rgba(36,132,31,.28)}
+  .page{max-width:1160px;margin:0 auto;padding:42px 24px 72px}
+  .hero{display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:36px;align-items:end;border-bottom:5px solid var(--deep);padding-bottom:34px;margin-bottom:34px}
+  .eyebrow{color:var(--orange);font-size:13px;font-weight:950;letter-spacing:.12em;text-transform:uppercase;margin:0 0 12px}
+  h1{font-size:58px;line-height:.96;letter-spacing:-.055em;color:var(--deep);margin:0 0 18px}
+  .lead{font-size:20px;max-width:780px;color:#3e4a3d;font-weight:650;margin:0}
+  .logoBox{background:var(--cream);border:1px solid var(--line);padding:22px}
+  .logoBox img{display:block;width:100%;height:auto}
+  .summaryGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:30px 0}
+  .stat{background:var(--cream);border:1px solid var(--line);padding:18px}
+  .stat b{display:block;color:var(--deep);font-size:28px;line-height:1}
+  .stat span{color:var(--muted);font-weight:750;font-size:13px}
+  section{margin:46px 0}
+  h2{font-size:34px;line-height:1.04;letter-spacing:-.035em;color:var(--deep);margin:0 0 16px}
+  h3{font-size:21px;line-height:1.1;color:var(--deep);margin:26px 0 10px}
+  p{color:#485548;margin:0 0 14px}
+  ul,ol{padding-left:22px;margin:10px 0 20px}
+  li{margin:7px 0;color:#3d493c}
+  .callout{background:#102f17;color:white;padding:24px;margin:24px 0}
+  .callout h2,.callout h3,.callout p,.callout li{color:white}
+  .callout .muted{color:#d9ead5}
+  table{width:100%;border-collapse:collapse;margin:18px 0 28px;background:white;border:1px solid var(--line)}
+  th,td{border-bottom:1px solid var(--line);padding:12px 13px;text-align:left;vertical-align:top}
+  th{background:var(--deep);color:white;font-size:12px;text-transform:uppercase;letter-spacing:.06em}
+  tr:nth-child(even) td{background:#fbf7ef}
+  td:nth-child(n+2):not(:last-child),th:nth-child(n+2):not(:last-child){white-space:nowrap}
+  .phaseGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  .phase{border:1px solid var(--line);background:var(--cream);padding:20px}
+  .offerGrid{display:grid;grid-template-columns:1.05fr .95fr;gap:20px}
+  .offer{border:1px solid rgba(14,59,24,.16);background:#fff;padding:22px}
+  .price{font-size:34px;color:var(--orange);font-weight:950;letter-spacing:-.035em;margin:6px 0}
+  .sourceList li{font-size:14px}
+  .footer{border-top:1px solid var(--line);padding-top:24px;color:var(--muted);font-size:13px}
+  @media (max-width:850px){.hero,.offerGrid,.phaseGrid{grid-template-columns:1fr}.summaryGrid{grid-template-columns:repeat(2,minmax(0,1fr))}h1{font-size:42px}}
+  @media print{body{background:white}.page{max-width:none;padding:24px}.logoBox{max-width:260px}.hero{grid-template-columns:1fr 240px}.summaryGrid{grid-template-columns:repeat(4,1fr)}section{break-inside:avoid}.phase,.offer,.stat,.callout{break-inside:avoid}a{border-bottom:0;color:#0e3b18}}
+</style>
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <div>
+      <p class="eyebrow">Meeting brief / July 2026</p>
+      <h1>Sportive Revenue Growth Plan</h1>
+      <p class="lead">A measurable growth path for a Miami athletic shoe retailer: prove daily content and retention first, then build the loyalty app once the data shows what the app should do.</p>
+    </div>
+    <div class="logoBox"><img src="sportive_logo_hires_transparent.png" alt="Sportive" /></div>
+  </header>
+
+  <div class="summaryGrid">
+    <div class="stat"><b>$500/day</b><span>base lift target to validate</span></div>
+    <div class="stat"><b>30-60</b><span>days before app commitment</span></div>
+    <div class="stat"><b>$3.5k-$5.5k</b><span>recommended lean retainer</span></div>
+    <div class="stat"><b>$333/day</b><span>approx. break-even at 45% margin</span></div>
+  </div>
+
+  <section class="callout">
+    <h2>Executive Answer</h2>
+    <p class="muted">Sportive should not start with heavy PPC or a full app build. The highest-return path is tracking, daily AI-assisted content, CRM capture, store-specific offers, and only then a loyalty app. The app is still important, but it should be built from measured customer behavior instead of assumptions.</p>
+  </section>
+
+  <section>
+    <h2>Current State Diagnosis</h2>
+    <table>
+      <thead><tr><th>Area</th><th>Current read</th><th>Implication</th></tr></thead>
+      <tbody>
+        <tr><td>Ecommerce</td><td><code>shopsportive.com</code> appears Shopify-backed.</td><td>Shopify can likely become the ecommerce attribution layer.</td></tr>
+        <tr><td>Store system</td><td>Retail Pro is likely the in-store POS/customer source to validate.</td><td>Customer, transaction, inventory, and store IDs need export/API confirmation.</td></tr>
+        <tr><td>Tracking</td><td>Google/Meta signals are visible; no obvious Klaviyo, Yotpo, or TikTok pixel.</td><td>Measurement is partial and should be fixed before spend increases.</td></tr>
+        <tr><td>Locations</td><td>Use 3 major Miami stores for the pilot; public package found 5 listed locations.</td><td>Focus on owner-priority stores, then expand.</td></tr>
+        <tr><td>Social/content</td><td>Content generator was let go; social presence is underdeveloped.</td><td>Daily AI content can close the execution gap quickly.</td></tr>
+        <tr><td>Retention</td><td>No obvious operational loyalty/CRM engine.</td><td>Owned customer capture is the fastest practical revenue lever.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Highest-ROI Growth Path</h2>
+    <div class="phaseGrid">
+      <article class="phase">
+        <h3>Phase 1: Tracking + Content Engine</h3>
+        <ul>
+          <li>Verify GA4, Meta Pixel, Google Tag Manager, Shopify analytics, and add TikTok Pixel.</li>
+          <li>Standardize UTMs, QR codes, short links, store codes, and campaign landing pages.</li>
+          <li>Launch daily AI-assisted Instagram/TikTok content: shoe drops, staff picks, fit education, On Cloud comfort, Nike/Jordan alerts, and last-pairs urgency.</li>
+          <li>Report weekly on views, clicks, signups, product interest, QR scans, orders, and attributed revenue.</li>
+        </ul>
+      </article>
+      <article class="phase">
+        <h3>Phase 2: Retention CRM</h3>
+        <ul>
+          <li>Add email/SMS capture on site, QR landing pages, checkout, and in-store scripts.</li>
+          <li>Segment by store, brand, size, category, purchase history, and event interest.</li>
+          <li>Launch welcome, birthday, winback, post-purchase, back-in-stock, drop alert, event invite, and replacement flows.</li>
+        </ul>
+      </article>
+      <article class="phase">
+        <h3>Phase 3: Loyalty/App</h3>
+        <ul>
+          <li>Build after content + CRM prove measurable demand.</li>
+          <li>MVP: rewards wallet, offer redemption, fit profile, brand hubs, store check-ins, push notifications, and saved preferences.</li>
+          <li>Avoid full ecommerce app complexity until Shopify and Retail Pro data sync is confirmed.</li>
+        </ul>
+      </article>
+      <article class="phase">
+        <h3>Phase 4: Vendor / Dropship Pilot</h3>
+        <ul>
+          <li>Treat On Cloud/vendor inventory as authorized endless aisle, not generic dropshipping.</li>
+          <li>Confirm inventory feeds, routing, returns, margin, and brand approval.</li>
+          <li>Pilot one vendor/category and one store campaign before expanding.</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <h2>What Sportive Can Track</h2>
+    <table>
+      <thead><tr><th>Metric</th><th>How</th><th>Why it matters</th></tr></thead>
+      <tbody>
+        <tr><td>Store visits</td><td>QR codes, check-in links, POS offer codes</td><td>Proves content drives physical traffic.</td></tr>
+        <tr><td>Email/SMS signups</td><td>Site forms, QR forms, checkout, in-store capture</td><td>Builds owned audience.</td></tr>
+        <tr><td>Product interest</td><td>Shopify product clicks, collection clicks, add-to-cart, saved-size forms</td><td>Shows what creates demand.</td></tr>
+        <tr><td>Online orders</td><td>Shopify orders with UTM/campaign fields</td><td>Direct ecommerce attribution.</td></tr>
+        <tr><td>Repeat purchase</td><td>Shopify + Retail Pro customer matching</td><td>Core retention metric.</td></tr>
+        <tr><td>Campaign revenue</td><td>UTM, QR, discount, landing page, POS code</td><td>Tells what to repeat.</td></tr>
+        <tr><td>Loyalty engagement</td><td>Wallet saves, redemptions, points activity, app opens</td><td>Measures app behavior change.</td></tr>
+        <tr><td>Vendor/dropship sales</td><td>Vendor SKU tags, order routing, gross margin</td><td>Proves endless aisle value.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>ROI Scenarios</h2>
+    <p>Assumptions: actual POS revenue, AOV, margin, traffic, and repeat purchase are not yet available. Model uses 30-day revenue lift, 45% illustrative gross margin, and a $4,500/month retainer midpoint.</p>
+    <table>
+      <thead><tr><th>Scenario</th><th>Revenue/day</th><th>Revenue/month</th><th>Gross margin at 45%</th><th>Retainer</th><th>After retainer</th></tr></thead>
+      <tbody>
+        <tr><td>Conservative low</td><td>$150</td><td>$4,500</td><td>$2,025</td><td>$4,500</td><td>-$2,475</td></tr>
+        <tr><td>Conservative high</td><td>$300</td><td>$9,000</td><td>$4,050</td><td>$4,500</td><td>-$450</td></tr>
+        <tr><td>Base target</td><td>$500</td><td>$15,000</td><td>$6,750</td><td>$4,500</td><td>$2,250</td></tr>
+        <tr><td>Aggressive low</td><td>$750</td><td>$22,500</td><td>$10,125</td><td>$4,500</td><td>$5,625</td></tr>
+        <tr><td>Aggressive high</td><td>$1,500</td><td>$45,000</td><td>$20,250</td><td>$4,500</td><td>$15,750</td></tr>
+      </tbody>
+    </table>
+    <p><strong>Break-even:</strong> At 45% gross margin and a $4,500/month retainer, Sportive needs about $10,000/month in incremental revenue, or about $333/day. At 40% margin, break-even is about $375/day. At 50% margin, it is about $300/day.</p>
+  </section>
+
+  <section>
+    <h2>Market Cost Comparison</h2>
+    <table>
+      <thead><tr><th>Need</th><th>Typical outside-market cost</th><th>Strategic500 position</th></tr></thead>
+      <tbody>
+        <tr><td>Social management</td><td>$500-$5,000/month for basic to standard management; full-service programs can run higher.</td><td>Daily AI content, scripts, reporting, and campaign calendar inside lean retainer.</td></tr>
+        <tr><td>Email/SMS retention</td><td>Commonly $2,000-$12,000+/month depending on scope and list size.</td><td>Build core flows without forcing a full agency retainer on day one.</td></tr>
+        <tr><td>Shopify/Retail Pro integration</td><td>Agency migration/integration can range from thousands to $10,000-$250,000+ depending on complexity.</td><td>Validate exports/APIs before any replatforming or custom integration.</td></tr>
+        <tr><td>Loyalty tools</td><td>Tool fees vary; many require demos for full pricing.</td><td>Start with measured campaigns and CRM before heavy loyalty platforms.</td></tr>
+        <tr><td>Mobile commerce app</td><td>Tapcart publishes Shopify app tiers; custom apps often run tens of thousands upfront.</td><td>Build a loyalty MVP only after 30-60 days of traction.</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>Recommended Strategic500 Offer</h2>
+    <div class="offerGrid">
+      <article class="offer">
+        <h3>Lean Growth Retainer</h3>
+        <div class="price">$3,500-$5,500/month</div>
+        <p>Use $4,500/month as the meeting midpoint.</p>
+        <ul>
+          <li>Weekly growth plan and reporting.</li>
+          <li>Daily AI-assisted content calendar and production prompts.</li>
+          <li>Instagram/TikTok creative direction, captions, hooks, and campaign concepts.</li>
+          <li>Tracking review, CRM planning, QR/offer architecture, app roadmap, and weekly action list.</li>
+        </ul>
+      </article>
+      <article class="offer">
+        <h3>Setup + App Phases</h3>
+        <div class="price">$2,500-$7,500 setup</div>
+        <p>Use for tracking, dashboards, QR/UTM system, CRM foundation, templates, and store capture scripts.</p>
+        <p>Quote the app separately after proof of traction and data access confirmation.</p>
+      </article>
+    </div>
+  </section>
+
+  <section>
+    <h2>Why Strategic500 Can Beat The Experienced Pros</h2>
+    <ul>
+      <li>Lower overhead: no bloated agency team or heavy ad-spend requirement.</li>
+      <li>Faster content velocity: AI turns product inventory into usable creative quickly.</li>
+      <li>Better local specificity: campaigns can be store-by-store, not generic ecommerce templates.</li>
+      <li>Measurement-first: the first work proves attribution before asking for major spend.</li>
+      <li>App discipline: build the app after data shows which behaviors matter.</li>
+      <li>Flexible stack: work with Shopify and Retail Pro realities instead of forcing a premature migration.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Questions To Ask Tomorrow</h2>
+    <ol>
+      <li>Which 3 stores should be treated as the pilot stores?</li>
+      <li>What is average daily revenue by store and online?</li>
+      <li>What are AOV and gross margin by footwear, apparel, and accessories?</li>
+      <li>Is <code>shopsportive.com</code> actively managed in Shopify admin?</li>
+      <li>Which Retail Pro version is live: Retail Pro 9, Prism, or another setup?</li>
+      <li>Can Retail Pro export customer, transaction, inventory, and SKU data?</li>
+      <li>How many customer emails/SMS numbers are currently usable?</li>
+      <li>Who owns Instagram, TikTok, Meta Business, Google, Shopify, and POS admin access?</li>
+      <li>Which vendors allow online promotion, dropship, or endless-aisle inventory?</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>Source Notes</h2>
+    <ul class="sourceList">
+      <li><a href="https://www.shopify.com/pricing">Shopify pricing</a>: Basic/Grow/Advanced/Plus pricing and POS Pro as an $89/month per-location add-on.</li>
+      <li><a href="https://www.klaviyo.com/pricing">Klaviyo pricing</a>: free tier includes 250 profiles, 500 email sends/month, SMS credits, segmentation, automation, and reporting.</li>
+      <li><a href="https://www.yotpo.com/pricing/">Yotpo pricing</a>: demo-led pricing for plan fit and growth products.</li>
+      <li><a href="https://www.tapcart.com/pricing">Tapcart pricing</a>: Shopify mobile app tiers and Shopify-only ecommerce support note.</li>
+      <li><a href="https://www.deloitte.com/us/en/insights/industry/retail-distribution/reshaping-customer-loyalty-programs.html">Deloitte loyalty research</a>: loyalty programs are a strategic lever; surveyed members report higher spend likelihood and higher spend.</li>
+      <li><a href="https://www.mckinsey.com/capabilities/growth-marketing-and-sales/our-insights/members-only-delivering-greater-value-through-loyalty-and-pricing">McKinsey loyalty/pricing research</a>: personalization and loyalty integration can improve gross margin dollars in pilots.</li>
+      <li><a href="https://www.nike.com/help/a/new-account">Nike authorized retailer guidance</a>: online selling and marketplace use have approval guardrails.</li>
+      <li><a href="https://www.retailpro.com/News/blog/index.php/2022/10/19/9-best-practices-for-building-your-tech-strategy-with-retail-pro-prism/">Retail Pro Prism guidance</a>: supports omnichannel inventory, APIs, ecommerce/vendor drop-ship integrations, and customer-centric POS operations.</li>
+    </ul>
+  </section>
+
+  <p class="footer">Prepared as a planning brief. ROI ranges are directional until Sportive provides POS sales, online revenue, AOV, gross margin, traffic, and customer retention data.</p>
+</main>
+</body>
+</html>

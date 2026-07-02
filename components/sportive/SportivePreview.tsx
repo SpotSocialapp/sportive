@@ -60,11 +60,20 @@ const roadmap = [
 ];
 
 const downloads = [
+  ["Open Revenue Growth Brief", "/sportive/Sportive_Revenue_Growth_Meeting_Brief_2026-07-02.html"],
+  ["Download Revenue Brief MD", "/sportive/Sportive_Revenue_Growth_Meeting_Brief_2026-07-02.md"],
   ["Download PowerPoint", "/sportive/Sportive_Rewards_Client_Presentation_v3.pptx"],
   ["Download PDF", "/sportive/Sportive_Rewards_Client_Presentation_v3.pdf"],
   ["Open Interactive Mockup", "/sportive/Sportive_Rewards_App_Mockup_v3.html"],
   ["Download Store Seed", "/sportive/sportive_store_master_seed_v3.csv"],
   ["Download Handoff", "/sportive/Sportive_Strategic500_Codex_Handoff_v3.md"]
+];
+
+const growthBriefCards = [
+  ["First move", "Tracking, TikTok/Instagram content, QR/store codes, and weekly reporting before heavy ad spend."],
+  ["Retention layer", "Email/SMS capture, segmentation by store, size, brand, purchase history, and lifecycle flows."],
+  ["App timing", "Build the loyalty app after 30-60 days of measured content and CRM demand."],
+  ["Offer model", "$3,500-$5,500/month lean retainer plus optional $2,500-$7,500 setup."]
 ];
 
 const mediaSlides = [
@@ -673,6 +682,28 @@ export default function SportivePreview() {
       </section>
 
       <section className="section-band roadmap-section">
+        <div className="growth-brief-panel" id="meeting-brief">
+          <div className="section-heading">
+            <p className="eyebrow">Revenue growth brief</p>
+            <h2>Tomorrow's discussion now has a measurable path, ROI range, and pricing anchor.</h2>
+            <p>
+              The meeting brief positions Strategic500 as the lean AI-assisted growth partner:
+              prove tracking, content, and retention first; build the app once the revenue
+              signals are real.
+            </p>
+            <a className="button secondary" href="/sportive/Sportive_Revenue_Growth_Meeting_Brief_2026-07-02.html">
+              Open meeting brief
+            </a>
+          </div>
+          <div className="growth-brief-grid">
+            {growthBriefCards.map(([title, body]) => (
+              <article className="growth-brief-card" key={title}>
+                <h3>{title}</h3>
+                <p>{body}</p>
+              </article>
+            ))}
+          </div>
+        </div>
         <div className="section-with-media">
           <div className="section-heading">
             <p className="eyebrow">Roadmap</p>

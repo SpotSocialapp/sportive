@@ -638,6 +638,45 @@ p {
   margin-bottom: 0;
 }
 
+.growth-brief-panel {
+  display: grid;
+  grid-template-columns: minmax(280px, 0.78fr) minmax(0, 1.22fr);
+  gap: 24px;
+  align-items: start;
+  margin-bottom: 48px;
+  border: 1px solid rgba(14, 59, 24, 0.16);
+  background:
+    linear-gradient(135deg, rgba(255, 253, 248, 0.98), rgba(239, 227, 206, 0.72)),
+    #ffffff;
+  padding: 28px;
+}
+
+.growth-brief-panel .section-heading p:not(.eyebrow) {
+  margin: 16px 0 24px;
+}
+
+.growth-brief-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.growth-brief-card {
+  min-height: 170px;
+  border: 1px solid var(--sportive-line);
+  background: #ffffff;
+  padding: 20px;
+}
+
+.growth-brief-card h3 {
+  color: var(--sportive-deep);
+  font-size: 1.18rem;
+}
+
+.growth-brief-card p {
+  margin-bottom: 0;
+}
+
 .section-with-media {
   display: grid;
   grid-template-columns: minmax(0, 0.82fr) minmax(320px, 1.18fr);
@@ -990,6 +1029,7 @@ p {
   .two-column,
   .downloads,
   .mockup-layout,
+  .growth-brief-panel,
   .section-with-media {
     grid-template-columns: 1fr;
   }
@@ -1015,6 +1055,7 @@ p {
 
   .campaign-media-grid,
   .commerce-grid,
+  .growth-brief-grid,
   .brand-partner-grid,
   .enterprise-grid,
   .approval-grid {
@@ -1063,6 +1104,7 @@ p {
   .media-card-grid,
   .deck-gallery,
   .shop-media-grid,
+  .growth-brief-grid,
   .brand-partner-grid,
   .enterprise-grid,
   .architecture-grid,
